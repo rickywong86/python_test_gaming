@@ -1,0 +1,45 @@
+{
+  "allow_mirror_picks": true,
+  "default_player_hp": 24,
+  "characters": [
+    {
+      "key": "Eevee",
+      "name": "Eevee",
+      "hp": 200,
+      "color": [210, 90, 90],
+      "image": "assets/eevee.gif",
+      "scale": 0.5,
+      "attacks": [
+        { "name": "Quick Attack", "damage": 10, "type": "melee", "grade": "year2" },
+        { "name": "Reckless Charge", "damage": 50, "type": "melee", "grade": "year3"}
+      ],
+      "blurb": "Pokemon character"
+    },
+    {
+      "key": "Gengar",
+      "name": "Gengar",
+      "hp": 200,
+      "color": [210, 90, 90],
+      "image": "assets/gengar.gif",
+      "scale": 0.3,
+      "attacks": [
+        { "name": "Quick Attack", "damage": 10, "type": "melee", "grade": "year2" },
+        { "name": "Hollow Dive", "damage": 50, "type": "melee", "grade": "year3"}
+      ],
+      "blurb": "Pokemon character"
+    },
+    {
+      "key": "Pikachu",
+      "name": "Pikachu",
+      "hp": 200,
+      "color": [210, 90, 90],
+      "image": "assets/pikachu.gif",
+      "scale": 0.3,
+      "attacks": [
+        { "name": "Quick Attack", "damage": 10, "type": "melee", "grade": "year2" },
+        { "name": "Electro Ball", "damage": 60, "type": "melee", "grade": "year3"}
+      ],
+      "blurb": "Pokemon character"
+    }
+  ]
+}
