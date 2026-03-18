@@ -1,0 +1,4 @@
+pygame-ce>=2.5
+pillow            # optional, for GIFs; prefer static PNGs on web
+# pygbag is for local packaging; you don't ship it in web bundle
+pygbag            # dev-only, install locally to build web
